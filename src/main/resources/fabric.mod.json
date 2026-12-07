@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "voronvisual",
+  "version": "1.0.0",
+  "name": "Voron Visual",
+  "description": "Voron Visual - client-side visuals: ClickGUI, HUD, ESP, tracers, hit effects.",
+  "authors": ["Voron"],
+  "environment": "client",
+  "entrypoints": { "client": ["ru.voron.visual.VoronVisual"] },
+  "mixins": ["voronvisual.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
